@@ -1,0 +1,1 @@
+Consumes UFW proxy rule lines from stdin and draws a minimal ASCII bar chart of port frequency with clean SIGPIPE handling.
